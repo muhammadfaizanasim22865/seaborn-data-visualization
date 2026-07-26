@@ -12,6 +12,6 @@ sns.histplot(df['Salary'],bins=6,edgecolor='black')
 
 plt.title("Salary Distribution")
 
-plt.savefig('histplot_of_Country.png')
+plt.savefig('histplot_of_Salary.png')
 
 plt.show()
