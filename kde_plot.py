@@ -14,6 +14,6 @@ sns.kdeplot(df['Age'],fill=True,color='red')
 
 plt.title("Age Density Distribution")
 
-plt.savefig('KDE_plot_of_Country.png')
+plt.savefig('KDE_plot_of_Age.png')
 
 plt.show()
